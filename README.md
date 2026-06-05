@@ -64,3 +64,24 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+# debug-app-practice
+
+## 概要
+COACHTECH 教材 Tutorial 10-4 「デバッグ　ハンズオン演習」で作成した成果物です。
+バグが含まれたユーザー登録機能をデバッグし、正しく動作するように修正しました。
+
+## 使用技術
+- PHP 8.x
+- Laravel 10.x
+- デバッグツール(`dd()`,`dump()`,`Log`ファサード)
+
+## 学んだこと
+- エラーメッセージを読み、問題個所を特定すること
+- `dd()`を使ったリクエストデータの確認と、その後の削除処理
+- `Log::info()`を使ったログ出力方法
+
+## 動作確認
+1. ユーザー登録フォームからユーザー登録
+2. フォーム送信時、エラー発生の有無を確認
+3. `/users`にアクセスすると登録したユーザーが一覧に表示されるか
